@@ -1,0 +1,6 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+
+# a review's outputs never belong in the kit
+reviews/
